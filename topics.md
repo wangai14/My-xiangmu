@@ -253,6 +253,7 @@
 
 ## others 
 
+- [slobys/manage-3x-ui](https://github.com/slobys/manage-3x-ui) - Manage your 3X-UI panels from Codex and Claude Code. Deploy panels, connect MCP, create nodes, and manage subscriptions and routing.
 - [slobys/telegram-group-manager](https://github.com/slobys/telegram-group-manager) - GroupGuard: self-hosted Chinese Telegram group moderation, points, schedules, optional OCR
 - [PAICNI/CFNext](https://github.com/PAICNI/CFNext) - CFNext —— 部署在 Cloudflare Workers / Pages 的多功能代理订阅管理面板
 - [OpenListTeam/OpenList-Worker](https://github.com/OpenListTeam/OpenList-Worker) - Service Worker for OpenList
