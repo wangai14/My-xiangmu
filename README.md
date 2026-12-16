@@ -153,6 +153,7 @@
 
 ## Python 
 
+- [slobys/manage-3x-ui](https://github.com/slobys/manage-3x-ui) - Manage your 3X-UI panels from Codex and Claude Code. Deploy panels, connect MCP, create nodes, and manage subscriptions and routing.
 - [slobys/telegram-group-manager](https://github.com/slobys/telegram-group-manager) - GroupGuard: self-hosted Chinese Telegram group moderation, points, schedules, optional OCR
 - [hezhanleiok/gate](https://github.com/hezhanleiok/gate) - 
 - [sosoveooo-bit/sosove-sku-board](https://github.com/sosoveooo-bit/sosove-sku-board) - SOSOVE SKU 运营与 AI 生图管理面板 · Self-hosted SKU ops, Meta ads and multi-platform AI image generation panel
