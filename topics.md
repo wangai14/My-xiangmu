@@ -253,6 +253,7 @@
 
 ## others 
 
+- [byJoey/cfnew-panel](https://github.com/byJoey/cfnew-panel) - CFnew 独立面板：Vercel 一键部署、订阅生成与 Worker 配置管理
 - [slobys/manage-3x-ui](https://github.com/slobys/manage-3x-ui) - Manage your 3X-UI panels from Codex and Claude Code. Deploy panels, connect MCP, create nodes, and manage subscriptions and routing.
 - [slobys/telegram-group-manager](https://github.com/slobys/telegram-group-manager) - GroupGuard: self-hosted Chinese Telegram group moderation, points, schedules, optional OCR
 - [PAICNI/CFNext](https://github.com/PAICNI/CFNext) - CFNext —— 部署在 Cloudflare Workers / Pages 的多功能代理订阅管理面板
