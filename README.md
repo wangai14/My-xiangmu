@@ -83,6 +83,7 @@
 
 ## JavaScript 
 
+- [byJoey/cfnew-panel](https://github.com/byJoey/cfnew-panel) - CFnew 独立面板：Vercel 一键部署、订阅生成与 Worker 配置管理
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
 - [sosoveooo-bit/japanese-copy-checker](https://github.com/sosoveooo-bit/japanese-copy-checker) - 
 - [sosoveooo-bit/sosove-x-posts](https://github.com/sosoveooo-bit/sosove-x-posts) - SOSOVE Japanese X post drafting and batch-publishing skill
