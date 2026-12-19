@@ -9,6 +9,7 @@
 - [ai](#ai)
 - [ai-agent](#ai-agent)
 - [ai-agents](#ai-agents)
+- [analytics](#analytics)
 - [android](#android)
 - [api](#api)
 - [awesome](#awesome)
@@ -63,6 +64,7 @@
 - [tailwindcss](#tailwindcss)
 - [telegram](#telegram)
 - [telegram-bot](#telegram-bot)
+- [typescript](#typescript)
 - [ubuntu](#ubuntu)
 - [ui](#ui)
 - [v2ray](#v2ray)
@@ -90,6 +92,10 @@
 ## ai-agents 
 
 - [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
+
+## analytics 
+
+- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 
 ## android 
 
@@ -239,6 +245,7 @@
 
 ## nextjs 
 
+- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - 一分钟搭建影视站，支持Docker等部署方式
 
 ## open-source 
@@ -399,6 +406,7 @@
 
 ## react 
 
+- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [lecepin/douyin-downloader](https://github.com/lecepin/douyin-downloader) - 使用非常简单的抖音视频无水印下载工具。支持下单个视频，以及下载某个人的所有视频。（采用rust+tauri编写，安装包非常小）
 
 ## rust 
@@ -413,6 +421,7 @@
 
 ## serverless 
 
+- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [MarSeventh/CloudFlare-ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - 🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.
 - [cunzhangcrypto/fanwan](https://github.com/cunzhangcrypto/fanwan) - 🍚 没得饭吃啷个办？先把饭碗儿摆出来嘛。一个有点土、有点好耍的开源在线饭碗儿，摆个碗、混口饭，顺便看看哪个兄弟伙最耿直。
 - [cf-pages/Telegraph-Image](https://github.com/cf-pages/Telegraph-Image) - Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.
@@ -441,6 +450,10 @@
 ## telegram-bot 
 
 - [luolongfei/freenom](https://github.com/luolongfei/freenom) - Freenom 域名自动续期。Freenom domain name renews automatically.
+
+## typescript 
+
+- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 
 ## ubuntu 
 
