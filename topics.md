@@ -245,7 +245,6 @@
 
 ## nextjs 
 
-- [RavelloH/InsightFlare](https://github.com/RavelloH/InsightFlare) - A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV) - 一分钟搭建影视站，支持Docker等部署方式
 
 ## open-source 
