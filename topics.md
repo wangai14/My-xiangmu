@@ -64,6 +64,7 @@
 - [tailwindcss](#tailwindcss)
 - [telegram](#telegram)
 - [telegram-bot](#telegram-bot)
+- [tiktok](#tiktok)
 - [typescript](#typescript)
 - [ubuntu](#ubuntu)
 - [ui](#ui)
@@ -449,6 +450,11 @@
 ## telegram-bot 
 
 - [luolongfei/freenom](https://github.com/luolongfei/freenom) - Freenom 域名自动续期。Freenom domain name renews automatically.
+
+## tiktok 
+
+- [sosoveooo-bit/creator-outreach-desk](https://github.com/sosoveooo-bit/creator-outreach-desk) - Local-first Instagram & TikTok creator outreach desk for the Japan market: candidate pool, CSV import/export, public-search connectors, Japanese DM copy drafting, and partnership/ROI tracking.
+- [Johnserf-Seed/TikTokDownload](https://github.com/Johnserf-Seed/TikTokDownload) - 抖音去水印批量下载用户主页作品、喜欢、收藏、图文、音频
 
 ## typescript 
 
